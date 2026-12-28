@@ -1,7 +1,19 @@
 body {
+  max-width: 650px;
+  margin: 0 auto;
   background-color: white;
   color: black;
-  font-family: Verdana;
+  font-family: Legitima;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+  background-color: deeppink;
+  font-family: Monotalic;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
 }
 
 .image-row {
@@ -10,8 +22,43 @@ body {
   gap: 35px;            
 }
 
+a {
+  color: deeppink;
+  text-decoration: underline;
+}
+
+a:hover {
+  color:black;
+  background-color: deeppink;
+}
+
+.stuff {
+  background-color: white;
+  color: black;
+  text-align: center;
+  font-family: Legitima;
+  border: 5px dashed deeppink;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+
+}
+
+.events {
+  background-color: deeppink;
+  color: black;
+  text-align: center;
+  font-family: Monotalic;
+  border: 5px dashed black;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
 .image-row img {
-  width: 32%;           
+  width: 25%;           
   height: auto;       
-  object-fit: cover;   
+  object-fit: cover;
 }
