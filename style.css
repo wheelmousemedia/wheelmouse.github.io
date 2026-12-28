@@ -24,9 +24,19 @@ h1 {
 }
 
 .image-row {
-  display: flex;      
-  justify-content: space-between;
-  gap: 35px;            
+  display: flex;
+  flex-wrap: wrap;  
+  gap: 16px;          
+  max-width: 650px;   
+  margin: 0 auto;         
+}
+
+.image-row img {
+  flex: 1 1 100px;       
+  max-width: 100%;   
+  width: 100px;    
+  height: auto;        
+  object-fit: cover;      
 }
 
 a {
@@ -62,19 +72,4 @@ a:hover {
   padding: 10px;
   margin: 20px 0;
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-}
-
-.image-row {
-  display: flex;
-  flex-wrap: wrap;        /* Allows images to drop to the next line on mobile */
-  gap: 16px;              /* Adds clean spacing between images */
-  max-width: 100%;      /* Sets your maximum container width */
-  margin: 0 auto;         /* Centers the container on the page */
-}
-
-.image-row img {
-  flex: 1 1 250px;        /* Grow, shrink, and set a minimum width before wrapping */
-  max-width: 100%;        /* Prevents images from ever overflowing the screen */
-  height: auto;           /* Keeps the original image aspect ratio */
-  object-fit: cover;      /* Optional: prevents distortion if you set a fixed height */
 }
