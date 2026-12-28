@@ -4,6 +4,13 @@ body {
   background-color: white;
   color: black;
   font-family: Legitima;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 650px) {
+  h1 {
+    font-size: 22px;
+  }
 }
 
 h1 {
